@@ -1,6 +1,6 @@
 # Request Specs
 
-There are two request specs, as many as enpoints
+There are two request specs, as many as endpoints
 
 ## rspec/requests/api/v1/activities_spec.rb
 

@@ -3,5 +3,5 @@ There is a rake task for loading given JSON data.
 * Destroys previous activities for the given city.
 * Populates the database.
 ```
-rake activity:load[filepath,CityName]
+rake activities:load[filepath,CityName]
 ```

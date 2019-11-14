@@ -33,4 +33,5 @@ They are expected to:
 - [x] Discard activities that opens or closes in the time range if there is no time to visit them
 
 There are two methods because I have not achieve yet how to make it works with only one.
+
 __There will be more tests if any bugs appear__.

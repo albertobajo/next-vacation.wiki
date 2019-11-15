@@ -17,9 +17,17 @@ With `eager_load` and activity `scopes` all the data is fetch with one query.
 Similarly to the previous one, it uses two queries. Returns a 400 error if params are invalid.
 
 ```
-@activity = Activity.includes(:category, :location, :district)
-                    .with_category(params['category'])
-                    .from_to(DateTime.parse(params['from']), DateTime.parse(params['to']))
-                    .order(minutes_spent: :desc)
-                    .first
+are_params_valid = params['from'].present? && params['to'].present? && params['category'].present?
+
+if are_params_valid
+    @activity = Activity.includes(:category, :location, :district)
+                        .with_category(params['category'])
+                        .from_to(DateTime.parse(params['from']), DateTime.parse(params['to']))
+                        .order(minutes_spent: :desc)
+                        .first
+
+    render json: {} if @activity.blank?
+else
+    render json: {}, status: :bad_request
+end
 ```

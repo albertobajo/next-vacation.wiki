@@ -11,7 +11,3 @@ I choose the stack I am used to work with (except PostGIS):
 Why using a database? There are currently few activities and only one city, _but think of it as the first milestone in a bigger project_.
 
 Why Docker? To avoid problems with gem dependencies, versions, different PostgreSQL, ...
-
-## E-R Diagram
-
-![](https://i.imgur.com/aL5qKDO.jpg)

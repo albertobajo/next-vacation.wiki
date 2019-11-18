@@ -21,7 +21,7 @@ With differente contexts, it is basically expected to:
 
 # Model Specs
 
-Basic validations (presence, uniquness, numericality) in all models.
+Basic validations (presence, uniqueness, numericality) in all models.
 
 ## rspec/models/activity_spec.rb
 
